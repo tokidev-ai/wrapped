@@ -97,6 +97,13 @@ const stories=[
   "Del contrato estable a la independencia económica.|De desarrollar funcionalidades a diseñar un negocio.|De usar IA a coordinar agentes.|De compartir conocimiento a cobrar por mentorías.|Del ingreso mensual al patrimonio.|De ejecutar cada tarea a aprender a delegar."
  ],
  [
+  "Finanzas • Ingresos mensuales",
+  "US$3.500 a US$4.700",
+  "Ese fue el rango de ingresos mensuales que compartiste en 2026.",
+  "En una etapa anterior habías llegado a unos US$9.300 al mes.",
+  "Con el cambio de ingresos, volviste a pensar en cómo combinar tu trabajo con los proyectos propios."
+ ],
+ [
   "El laboratorio de IA",
   "Del café al calendario.",
   "Imaginate despertar con un resumen de tu día y una agenda que ya tuvo en cuenta tus prioridades.",
@@ -173,11 +180,11 @@ for(let z=.98;z>.68 && (el.offsetHeight*Number(el.style.zoom)>a.clientHeight-3 |
 window.onresize=fit
 function show(k){
 n=Math.max(0,k%stories.length);t=0
-let [tag,h,p,list='',end='']=stories[n],rows=list?list.split('|'):[],hero=[6,7,9,19,21].includes(n)
+let [tag,h,p,list='',end='']=stories[n],rows=list?list.split('|'):[],hero=[6,7,9,20,22].includes(n)
 colors[n%5].split(' ').forEach((v,j)=>main.style.setProperty(['--b','--f','--accent'][j],v))
 $('aside').innerHTML=hero||!n?'':art()
 a.className=!n?'cover':rows.length>5?'dense':''
-a.innerHTML='<section><small>'+tag+'</small><h1>'+h+'</h1>'+(!n?art()+'<strong>2026</strong>':hero?art():'')+(p?'<p>'+p+'</p>':'')+'<ul>'+rows.map(r=>{let [x,y]=r.split('~');return '<li>'+x+(y?'<b>'+y+(n===17?'':'%')+'</b><em style="--v:'+y+'%"></em>':'')+'</li>'}).join('')+'</ul>'+(end?'<p>'+end+'</p>':'')+'</section>'
+a.innerHTML='<section><small>'+tag+'</small><h1>'+h+'</h1>'+(!n?art()+'<strong>2026</strong>':hero?art():'')+(p?'<p>'+p+'</p>':'')+'<ul>'+rows.map(r=>{let [x,y]=r.split('~');return '<li>'+x+(y?'<b>'+y+(n===18?'':'%')+'</b><em style="--v:'+y+'%"></em>':'')+'</li>'}).join('')+'</ul>'+(end?'<p>'+end+'</p>':'')+'</section>'
 fit()
 a.scrollTop=0
 duration=Math.max(8000,a.innerText.split(/\s+/).length*420)
