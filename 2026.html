@@ -1,24 +1,29 @@
-<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>2026 • Wrapped de Rodrigo Torrico</title>
+<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>2026 • Wrapped</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101013;display:grid;place-items:center;height:100dvh;font-family:Arial,sans-serif}main{width:min(100vw,52dvh);height:94dvh;container-type:size;position:relative;overflow:hidden;border-radius:24px;background:var(--b);color:var(--f);touch-action:pan-y;isolation:isolate}
 @media(max-aspect-ratio: 3/4){main{width:100vw;height:100dvh;border-radius:0}}
 header,footer,nav{position:absolute;left:6%;right:6%;display:flex;align-items:center;justify-content:space-between;z-index:2}nav{top:2%;gap:3px}i{flex:1;background:color-mix(in srgb,currentColor 22%,transparent);height:3px}i:before{content:'';display:block;height:100%;background:currentColor;width:var(--p,0)}header{top:3.3%}footer{bottom:3%}small,header,footer{font:bold min(3cqw,1.65cqh) monospace;letter-spacing:.08em;text-transform:uppercase}button{font:inherit;color:inherit;background:none;border:1px solid;border-radius:50px;cursor:pointer;min-height:40px;padding:0 15px}button:hover,.solid{background:var(--f);color:var(--b);border-color:var(--f)}header button{border:none;font-size:16px}article{overflow-x:hidden;position:absolute;inset:12% 7% 12%;display:flex;flex-direction:column;justify-content:center;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin}section{margin:auto 0;animation:rise .45s both}h1{font-size:min(13cqw,7.4cqh);letter-spacing:-.075em;line-height:.94;margin:2.2cqh 0;font-weight:1000;text-wrap:balance}p,li{font-size:min(4.55cqw,2.52cqh);line-height:1.32;letter-spacing:-.025em}p{margin:1.7cqh 0}ul{padding:0;margin:0;list-style:none}li{padding:1.15cqh 0;border-top:1px solid currentColor}b{float:right}em{display:block;margin-top:.6cqh;height:.6cqh;background:linear-gradient(90deg,currentColor var(--v),transparent 0);border-bottom:1px solid}
 svg{overflow:visible;width:100%;height:23cqh;display:block;overflow:visible}g{transform-origin:center;animation:rotate 32s linear infinite}aside{position:absolute;top:-19%;right:-43%;width:110%;z-index:-1;opacity:.34}aside svg{height:48cqh}.cover h1{font-size:min(18cqw,10cqh);margin:1cqh 0}.cover svg{height:34cqh}.cover strong{font-size:min(32cqw,17cqh);display:block;line-height:.9;letter-spacing:-.09em}.dense li{font-size:min(4.1cqw,2.19cqh);padding:.72cqh 0}.dense h1{font-size:min(11cqw,6cqh)}@keyframes rise{from{opacity:0;transform:translateY(0)}}@keyframes rotate{to{transform:rotate(360deg)}}.paused g{animation-play-state:paused}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<main><nav></nav><header><a href="/" style="color:inherit;text-decoration:none;padding:12px 0" aria-label="Volver al menú de años">← Años</a><span style="margin:auto">2026</span><button style="margin-left:auto" id=sound aria-label="Silenciar música">♫</button><button id=play aria-label="Reproducción automática">▶</button></header><aside></aside><article aria-live=polite></article><footer><button id=prev aria-label=Anterior>←</button><span id=count></span><button class=solid id=next></button></footer></main>
+dialog{--f:#c2ff39;--b:#17171c;border:0;border-radius:22px;background:var(--b);color:white;padding:24px;max-width:94vw}dialog::backdrop{background:#000b}dialog h2{margin-top:0}input{display:block;width:100%;font-size:26px;letter-spacing:.5em;text-align:center;border-radius:10px;border:none;padding:10px;margin:10px 0}#status{color:#ffaf91;max-width:260px;margin:16px 0}#unlock{border:1px solid}#unlockHere{margin-top:12px}</style>
+<main><nav></nav><header><a href="/" style="color:inherit;text-decoration:none;padding:12px 0" aria-label="Volver al menú de años">← Años</a><button id="unlock" style="font-size:13px;padding:0 6px">Ver con PIN</button><button style="margin-left:auto" id=sound aria-label="Silenciar música">♫</button><button id=play aria-label="Reproducción automática">▶</button></header><aside></aside><article aria-live=polite></article><footer><button id=prev aria-label=Anterior>←</button><span id=count></span><button class=solid id=next></button></footer></main>
+<dialog aria-labelledby="pt"><form id="gate">
+<h2 id="pt">Historias privadas</h2>
+<label>PIN de 4 dígitos<input id="pin" type="password" inputmode="numeric" autocomplete="off" pattern="[0-9]{4}" maxlength="4" required autofocus></label>
+<div role="alert" id="status"></div>
+<button type="button" id="cancel">Cancelar</button> <button class="solid">Desbloquear</button>
+</form></dialog>
 <script>
 const stories=[
  [
-  "Cochabamba • 01 ene — 22 dic",
+  "01 ene — 22 dic",
   "Wrapped",
   "El año en que empezaste a pensar como fundador."
  ],
  [
   "En números",
-  "Cumpliste 30.",
-  "Y llegaste con más de siete años en software, tres proyectos propios en primer plano y una pregunta que se repetía.",
-  "7+ años de experiencia|Nible · SolveOS · Tokidev|2 destinos en tu agenda · 🇧🇷 Río y 🇺🇸 Miami|1 compañero incondicional · Mythos",
-  "¿Estoy aprovechando todo mi potencial?"
+  "Tres proyectos.",
+  "Una herramienta para desarrollar software, una marca personal y una plataforma de reservas.",
+  "Dos destinos en la agenda · Brasil y Estados Unidos|Una comunidad que sigue creciendo|Un husky que siempre quiere salir a pasear."
  ],
  [
   "Tus géneros • Estimación personal",
@@ -28,9 +33,9 @@ const stories=[
   "Clientes, ventas y socios empezaron a compartir espacio con el código."
  ],
  [
-  "Proyecto del año • Nible",
-  "$10.000 al mes.",
-  "Esa es tu meta de ingresos recurrentes para Nible.",
+  "Proyecto del año",
+  "Reservas en línea.",
+  "Tu objetivo es que los negocios puedan gestionar sus citas sin perder tiempo.",
   "Construiste un producto de reservas y trabajaste en producción, infraestructura y despliegues automáticos.|Gestionaste decenas de mejoras y empezaste a validar el producto con demos.|Exploraste socios para ventas, asuntos legales y marca, con Bolivia y EE. UU. en mente.",
   "Tu prueba de éxito será que la empresa funcione incluso cuando te tomes vacaciones."
  ],
@@ -42,23 +47,23 @@ const stories=[
   "Tu pregunta favorita tenía muchas versiones. ¿Qué más puedo automatizar?"
  ],
  [
-  "Marca personal • Tokidev",
+  "Marca personal",
   "Tu voz propia.",
   "Escribiste en español e inglés, diste charlas y exploraste mentorías premium, colaboraciones y contenido comercial.",
   "Gobernante~40|Sabio~30|Creador~20|Héroe~10",
   "Así definiste los arquetipos de tu marca."
  ],
  [
-  "Marzo • SolveOS",
+  "Marzo • tu CLI",
   "Plan. Build. Ship.",
   "¿Cómo cambiaría el desarrollo si la IA te acompañara desde la idea hasta el lanzamiento?",
   "",
-  "Con SolveOS pusiste esa pregunta a prueba. En marzo ya tenías una primera versión de tu herramienta de línea de comandos, la v0.1.0."
+  "Con tu CLI pusiste esa pregunta a prueba. En marzo ya tenías una primera versión de tu herramienta de línea de comandos, la v0.1.0."
  ],
  [
-  "Comunidad • Cochabamba",
+  "Comunidad",
   "100+ personas",
-  "En abril ayudaste a reunir a más de cien personas en Build with AI. En julio, otras 40 a 50 se juntaron en el encuentro de Angular en Cochabamba.",
+  "En abril ayudaste a reunir a más de cien personas en Build with AI. En julio, otras 40 a 50 se juntaron en el encuentro de Angular.",
   "",
   "Después de casi nueve años en comunidades tecnológicas, seguís encontrando motivos para organizar la próxima charla."
  ],
@@ -66,28 +71,26 @@ const stories=[
   "Temporada 01 • Ene — Mar",
   "Volver a empezar.",
   "Arrancaste con un nuevo contrato. En febrero, un proyecto que todavía no llegaba a su primera versión quedó en el camino.",
-  "Exploraste otras oportunidades laborales.|Publicaste artículos sobre IA y la conexión de Claude con Figma.|Lanzaste la primera CLI de SolveOS.",
+  "Exploraste otras oportunidades laborales.|Publicaste artículos sobre IA y la conexión de Claude con Figma.|Lanzaste la primera versión de tu CLI.",
   "La incertidumbre laboral le dio más peso a una idea que ya tenías. Construir algo propio."
  ],
  [
   "Temporada 02 • Abr — Jun",
-  "El 1 de mayo.",
-  "Cumpliste 30 entre eventos, planes para enseñar IA y decisiones sobre el futuro de Tokidev.",
-  "",
-  "Dos preguntas para esta nueva década. ¿Qué querés construir y qué estás listo para dejar atrás?"
+  "Una nueva etapa.",
+  "Entre charlas y talleres, empezaste a decidir qué rumbo darle a tu marca personal."
  ],
  [
   "Temporada 03 • Jul — Sep",
   "Mil ideas y un amanecer.",
   "En septiembre, Ipanema y un plan para ver el amanecer a las 5:30 se hicieron un espacio entre tantas ideas.",
-  "Un pase mensual para tomar café|Gift cards y servicios digitales|Mentorías y colaboraciones comerciales|Nuevas oportunidades laborales y Nible",
+  "Un pase mensual para tomar café|Gift cards y servicios digitales|Mentorías y colaboraciones comerciales|Nuevas oportunidades laborales y el proyecto de reservas",
   "Elegir dónde poner tu energía empezó a importar más."
  ],
  [
   "Temporada 04 • Oct — Dic",
   "«Mi año más productivo».",
-  "Así describiste 2026 en noviembre, mientras Nible ganaba terreno y empezabas a pensar en inversiones a diez años.",
-  "Exploraste oro, cripto y nuevas fuentes de ingresos.|Miami entró en la agenda con planes para el 27 de noviembre al 5 de diciembre.|Comparaste precios de tecnología, perfumes y ropa para importar.",
+  "Así describiste 2026 en noviembre, mientras el proyecto de reservas ganaba terreno y empezabas a pensar en inversiones a diez años.",
+  "Exploraste oro, cripto y nuevas fuentes de ingresos.|Miami entró en la agenda con planes para fin de año.|Comparaste precios de tecnología, perfumes y ropa para importar.",
   "La gran tentación del año fue Apple."
  ],
  [
@@ -97,11 +100,9 @@ const stories=[
   "Del contrato estable a la independencia económica.|De desarrollar funcionalidades a diseñar un negocio.|De usar IA a coordinar agentes.|De compartir conocimiento a cobrar por mentorías.|Del ingreso mensual al patrimonio.|De ejecutar cada tarea a aprender a delegar."
  ],
  [
-  "Finanzas • Ingresos mensuales",
-  "US$3.500 a US$4.700",
-  "Ese fue el rango de ingresos mensuales que compartiste en 2026.",
-  "En una etapa anterior habías llegado a unos US$9.300 al mes.",
-  "Con el cambio de ingresos, volviste a pensar en cómo combinar tu trabajo con los proyectos propios."
+  "Acceso restringido",
+  "Finanzas",
+  "Los ingresos y las metas económicas están protegidos. Podés seguir con la próxima historia o ingresar el PIN para ver los detalles."
  ],
  [
   "El laboratorio de IA",
@@ -115,11 +116,11 @@ const stories=[
   "Una reserva.",
   "Para quien pide una cita, son unos pocos clics. Del otro lado hay decisiones de diseño, pruebas y muchas conversaciones.",
   "",
-  "Con Nible empezaste a mirar ese recorrido desde ambos lados del mostrador."
+  "Con el proyecto de reservas empezaste a mirar ese recorrido desde ambos lados del mostrador."
  ],
  [
   "Fuera de pantalla",
-  "Mythos",
+  "Tu husky",
   "Tu husky de tres años se reserva la energía para los paseos. Aunque una visita a la cocina también suele funcionar.",
   "",
   "Un buen recordatorio para levantarte del escritorio."
@@ -128,7 +129,7 @@ const stories=[
   "Premios • Edición 2026",
   "Y el premio es para…",
   "",
-  "Proyecto · Nible|Tecnología · IA agéntica|Obsesión · Automatizarlo todo|Nuevo rol · CEO|Experiencia · Río de Janeiro|Tentación · Apple|Compañero · Mythos, tu husky|Talento · Ver negocios en lo cotidiano|Rival · La dispersión|Por aprender · Delegar y soltar el control|Desafío personal · Encontrar el equilibrio|Victoria · Seguir creando con incertidumbre"
+  "Proyecto · Plataforma de reservas|Tecnología · IA agéntica|Obsesión · Automatizarlo todo|Nuevo rol · CEO|Experiencia · Río de Janeiro|Tentación · Apple|Compañero · Tu husky|Talento · Ver negocios en lo cotidiano|Rival · La dispersión|Por aprender · Delegar y soltar el control|Desafío personal · Encontrar el equilibrio|Victoria · Seguir creando con incertidumbre"
  ],
  [
   "Tu perfil • Lectura subjetiva",
@@ -140,7 +141,7 @@ const stories=[
   "En repetición • Frases recreadas",
   "Tus cinco preguntas.",
   "",
-  "01　¿Cómo automatizo esto con IA?|02　¿Esto podría convertirse en un negocio?|03　¿Qué necesito para generar diez mil dólares al mes?|04　¿Cómo organizo mejor mis prioridades?|05　Con todo lo que sabes de mí, ¿qué probabilidades tengo de tener éxito?",
+  "01　¿Cómo automatizo esto con IA?|02　¿Esto podría convertirse en un negocio?|03　¿Qué necesito para generar ingresos recurrentes?|04　¿Cómo organizo mejor mis prioridades?|05　Con todo lo que sabes de mí, ¿qué probabilidades tengo de tener éxito?",
   "Tu ventaja es poder construir lo que imaginás. Tu riesgo es querer hacerlo todo a la vez."
  ],
  [
@@ -148,19 +149,19 @@ const stories=[
   "Antes de mover la meta…",
   "Este año atravesaste cambios importantes. También enseñaste, viajaste, creaste productos y reuniste a tu comunidad.",
   "",
-  "Rodrigo, cuando cumplís una meta, ¿cuánto tiempo te das para disfrutarla antes de elegir la siguiente?"
+  "Cuando cumplís una meta, ¿cuánto tiempo te das para disfrutarla antes de elegir la siguiente?"
  ],
  [
   "Tráiler • 2027",
   "Consolidar.",
   "Siete prioridades sugeridas para tu próximo año.",
-  "Nible · Conseguir ingresos recurrentes.|Carrera · Consolidarte como AI Engineer.|Finanzas · Construir patrimonio a largo plazo.|Tokidev · Publicar con constancia.|Amistades · Reservar tiempo para ver a tu gente.|Salud · Sostener el ejercicio y el descanso.|Enfoque · Decir que no, incluso a buenas ideas.",
+  "Reservas · Conseguir ingresos recurrentes.|Carrera · Consolidarte como AI Engineer.|Finanzas · Construir patrimonio a largo plazo.|Marca · Publicar con constancia.|Amistades · Reservar tiempo para ver a tu gente.|Salud · Sostener el ejercicio y el descanso.|Enfoque · Decir que no, incluso a buenas ideas.",
   "Y reservar tiempo para disfrutar lo que ya construiste."
  ],
  [
   "Créditos • Balance personal",
   "8,7 / 10",
-  "A los 30 empezaste a diseñar una empresa que algún día pueda funcionar sin vos. Y si mejora la vida de otras personas, vas a tener una razón más para sentirte orgulloso.",
+  "Empezaste a diseñar una empresa que algún día pueda funcionar sin vos. Y si mejora la vida de otras personas, vas a tener una razón más para sentirte orgulloso.",
   "",
   "♫ Amanecer · Instrumental original<br>Mi canción elegida para tu cierre de año sigue siendo The Nights, de Avicii."
  ]
@@ -185,6 +186,12 @@ colors[n%5].split(' ').forEach((v,j)=>main.style.setProperty(['--b','--f','--acc
 $('aside').innerHTML=hero||!n?'':art()
 a.className=!n?'cover':rows.length>5?'dense':''
 a.innerHTML='<section><small>'+tag+'</small><h1>'+h+'</h1>'+(!n?art()+'<strong>2026</strong>':hero?art():'')+(p?'<p>'+p+'</p>':'')+'<ul>'+rows.map(r=>{let [x,y]=r.split('~');return '<li>'+x+(y?'<b>'+y+(n===18?'':'%')+'</b><em style="--v:'+y+'%"></em>':'')+'</li>'}).join('')+'</ul>'+(end?'<p>'+end+'</p>':'')+'</section>'
+if(n===13&&!openMode){
+ const button=document.createElement('button')
+ button.id='unlockHere';button.className='solid';button.textContent='Ingresar PIN'
+ button.onclick=ask;button.onpointerdown=button.onpointerup=e=>e.stopPropagation()
+ a.firstElementChild.append(button)
+}
 fit()
 a.scrollTop=0
 duration=Math.max(8000,a.innerText.split(/\s+/).length*420)
@@ -199,8 +206,37 @@ $('#play').onclick=()=>toggle(!auto);$('#prev').onclick=()=>show(n-1);$('#next')
 let x,y
 a.onpointerdown=e=>{a.setPointerCapture(e.pointerId);x=e.clientX;y=e.clientY}
 a.onpointerup=e=>{if(Math.abs(e.clientY-y)>40)return;let d=e.clientX-x;show(n+(Math.abs(d)>35?Math.sign(-d):e.clientX<innerWidth/2&&n?-1:1))}
-onkeydown=e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1);if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle(!auto)}}
+onkeydown=e=>{if(dialog.open)return;if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1);if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle(!auto)}}
 function tick(now){if(auto&&!document.hidden){t+=Math.min(now-last,100);nav.children[n].style.setProperty('--p',100*t/duration+'%');if(t>=duration)show(n+1)}last=now;requestAnimationFrame(tick)}
+let openMode=false,version=0
+const dialog=$('dialog'),pin=$('#pin'),feedback=$('#status'),original=stories.slice()
+function lock(){
+ version++;openMode=false;Object.assign(stories,original);$('#unlock').textContent='Ver con PIN';show(n)
+}
+function ask(){
+ toggle(false)
+ if(openMode)return lock()
+ feedback.textContent='';dialog.showModal();pin.focus()
+}
+$('#unlock').onclick=ask
+$('#cancel').onclick=()=>dialog.close()
+dialog.onclose=()=>{pin.value='';version++}
+window.addEventListener('pagehide',()=>{if(dialog.open)dialog.close();lock()})
+$('#gate').onsubmit=async e=>{
+ e.preventDefault()
+ const id=++version
+ feedback.textContent='Comprobando…'
+ try{
+ const req=fetch('/api/unlock',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin:pin.value}),cache:'no-store'})
+ pin.value=''
+ const res=await req
+ if(id!==version)return
+ if(!res.ok){feedback.textContent=res.status===429?'Esperá tres minutos antes de volver a intentar.':res.status===401?'PIN incorrecto. Intentá de nuevo.':'Acceso no disponible.';pin.focus();return}
+ const items=await res.json()
+ if(id!==version||!dialog.open)return
+ Object.assign(stories,items);openMode=true;$('#unlock').textContent='Bloquear';dialog.close();show(n)
+ }catch{feedback.textContent='No se pudo conectar. Intentá de nuevo.'}
+}
 show(0);requestAnimationFrame(tick)
 // Amanecer • original, 108 bpm
 let ctx, timer, step=0, at=0, enabled=true, started=false
